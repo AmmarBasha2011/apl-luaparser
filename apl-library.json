@@ -3,7 +3,7 @@
  "package": "luaparser",
  "version": "1.0.0",
  "title": "مكتبة luaparser للغة APL",
- "description": "مكتبة luaparser للغة APL. كلمات عربية للغة APL تلف حزمة luaparser.",
+ "description": "تحليل شيفرة Lua في بايثون بأسماء عربية: شجرة التحليل وزوّارها.",
  "entry": "luaparser_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
